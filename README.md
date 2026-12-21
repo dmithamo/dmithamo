@@ -4,7 +4,6 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-dmithamo.dev-10B981?style=flat-square&logo=googlechrome&logoColor=white)](https://dmithamo.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dennis--mithamo-1E293B?style=flat-square&logo=linkedin&logoColor=10B981)](https://linkedin.com/in/dennis-mithamo)
-[![Email](https://img.shields.io/badge/Email-dennisbmithamo%40gmail.com-1E293B?style=flat-square&logo=gmail&logoColor=10B981)](mailto:dennisbmithamo@gmail.com)
 
 ---
 
